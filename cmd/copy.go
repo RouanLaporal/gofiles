@@ -23,10 +23,10 @@ var copyCmd = &cobra.Command{
 	Short: "Copie des fichiers ou des répertoires",
 	Long: `La commande copy permet de copier des fichiers ou des répertoires. avec diverses options de filtrage et de confirmation.
 	Exemples :
-	gofiles copy file.txt --dest ./backup/          # Copie un fichier
-	gofiles copy --pattern="*.go" --dest ./backup/  # Copie tous les .go
-	gofiles copy ./src --dest ./backup --recursive  # Copie récursive
-	gofiles copy file.txt --dest ./backup --confirm # Avec confirmation`,
+	gofiles copy file.txt ./backup/          		# Copie un fichier
+	gofiles copy --pattern="*.go" ./backup/  		# Copie tous les .go
+	gofiles copy ./src ./backup --recursive  		# Copie récursive
+	gofiles copy file.txt ./backup --confirm 		# Avec confirmation`,
 
 	Args: cobra.MinimumNArgs(2),
 	Run: func(cmd *cobra.Command, args []string) {
